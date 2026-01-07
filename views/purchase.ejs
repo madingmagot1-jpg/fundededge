@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <%- include('partials/head') %>
+</head>
+
+<body class="bg-base h-screen flex items-center justify-center relative overflow-hidden">
+    <!-- Background Noise -->
+    <div
+        class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 brightness-100 contrast-150 mix-blend-overlay">
+    </div>
+    <!-- Glow -->
+    <div
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-red-500/10 rounded-full blur-[100px]">
+    </div>
+
+    <div class="glass p-10 rounded-3xl border border-white/5 max-w-md w-full text-center relative z-10 mx-4">
+        <div class="w-16 h-16 bg-red-500/10 rounded-full flex items-center justify-center mx-auto mb-6">
+            <svg class="w-8 h-8 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
+                </path>
+            </svg>
+        </div>
+
+        <h1 class="text-3xl font-display font-bold mb-4">Access Restricted</h1>
+        <p class="text-text-muted mb-8 text-lg">
+            This terminal is reserved for <span class="text-white font-semibold">funded traders</span>. Please purchase
+            a challenge to continue.
+        </p>
+
+        <div class="space-y-4">
+            <a href="https://whop.com/" target="_blank"
+                class="block w-full py-4 bg-accent text-black font-bold rounded-xl hover:bg-accent-hover transition-colors shadow-lg shadow-accent/20">
+                Purchase Challenge
+            </a>
+            <a href="/logout" class="block text-sm text-text-muted hover:text-white transition-colors">
+                Return to Home
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>
